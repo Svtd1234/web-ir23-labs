@@ -1,0 +1,9 @@
+.catalog__count {
+  margin: 28px 0 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.catalog__count strong {
+  color: var(--ink);
+}

@@ -1,0 +1,64 @@
+.catalog-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.catalog-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px;
+}
+
+.catalog-card__title {
+  margin-bottom: 14px;
+  font-size: 24px;
+  color: var(--turf);
+}
+
+.catalog-card__facts {
+  display: flex;
+  gap: 24px;
+  margin: 0 0 12px;
+}
+
+.catalog-card__fact dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.catalog-card__fact dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.catalog-card__meter {
+  height: 6px;
+  margin-bottom: 18px;
+  border-radius: 3px;
+  background-color: var(--line);
+  overflow: hidden;
+}
+
+.catalog-card__meter-fill {
+  height: 100%;
+  border-radius: 3px;
+  background-color: var(--floodlight);
+}
+
+.catalog-card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.catalog-card__btn {
+  width: 100%;
+}
