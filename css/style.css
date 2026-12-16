@@ -1,0 +1,313 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: #2b2b2b;
+    background-color: #f4f5f7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 14px 24px;
+    background-color: #f7f7f8;
+    border-bottom: 1px solid #e0e2e6;
+}
+
+.navbar__brand {
+    font-size: 15px;
+    color: #9aa0a6;
+    font-weight: 500;
+}
+
+.navbar__tab {
+    font-size: 14px;
+    color: #333;
+    padding: 6px 2px;
+}
+
+.navbar__tab.active {
+    font-weight: 700;
+    border-bottom: 2px solid #1e2a32;
+}
+
+.navbar__search {
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.navbar__search input {
+    padding: 7px 10px;
+    border: 1px solid #c3c7ce;
+    border-radius: 4px;
+    font-size: 13px;
+    min-width: 200px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #e4e6ea;
+    color: #222;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn-outline-blue {
+    background-color: transparent;
+    border-color: #2f6fed;
+    color: #2f6fed;
+}
+
+.btn-outline-red {
+    background-color: transparent;
+    border-color: #d9534f;
+    color: #d9534f;
+}
+
+.btn-primary {
+    background-color: #2f6fed;
+    color: #fff;
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+}
+
+.btn-edit {
+    background-color: #5bc0de;
+    color: #fff;
+}
+
+.btn-remove {
+    background-color: #d9534f;
+    color: #fff;
+}
+
+.page-body {
+    display: flex;
+    gap: 32px;
+    padding: 28px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.page-body--form {
+    justify-content: center;
+}
+
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.sidebar__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e3e5e8;
+}
+
+.sidebar__count-value {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.toggle {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle__slider {
+    position: absolute;
+    inset: 0;
+    background-color: #c3c7ce;
+    border-radius: 22px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.toggle__slider::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 2px;
+    top: 2px;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.toggle input:checked + .toggle__slider {
+    background-color: #2f6fed;
+}
+
+.toggle input:checked + .toggle__slider::before {
+    transform: translateX(18px);
+}
+
+.stadium-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-content: start;
+}
+
+.stadium-card {
+    background-color: #fff;
+    border: 1px solid #e3e5e8;
+    border-radius: 6px;
+    padding: 14px;
+}
+
+.stadium-card__image {
+    height: 120px;
+    background-color: #eceef0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stadium-card__title {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.stadium-card__text {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.stadium-card__meta {
+    font-size: 11px;
+    color: #9aa0a6;
+    margin-bottom: 12px;
+}
+
+.stadium-card__actions {
+    display: flex;
+    gap: 8px;
+}
+
+.stadium-card__actions .btn {
+    flex: 1;
+    text-align: center;
+}
+
+.empty-state {
+    color: #888;
+    font-size: 14px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.form-card h1 {
+    font-size: 26px;
+    margin-bottom: 28px;
+}
+
+.stadium-form {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: left;
+}
+
+.stadium-form label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 14px;
+}
+
+.stadium-form input {
+    padding: 9px 10px;
+    border: 1px solid #c3c7ce;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.stadium-form input:invalid {
+    border-color: #d9534f;
+}
+
+.stadium-form button {
+    margin-top: 24px;
+}
+
+.form-alert {
+    max-width: 420px;
+    margin: 40px auto 0;
+    background-color: #f9dede;
+    border: 1px solid #ebc7c7;
+    color: #a33;
+    padding: 14px 16px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.form-alert strong {
+    margin-right: 4px;
+}
+
+.form-alert__close {
+    background: transparent;
+    border: none;
+    color: #a33;
+    cursor: pointer;
+    font-size: 15px;
+    line-height: 1;
+}
+
+.hidden {
+    display: none !important;
+}
