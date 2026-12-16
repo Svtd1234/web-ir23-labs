@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <span class="navbar__brand">Стадіони</span>
+        <a href="index.html" class="navbar__tab active">Мої стадіони</a>
+        <a href="create.html" class="navbar__tab">Створити стадіон</a>
+
+        <div class="navbar__search">
+            <input type="text" id="search-input" placeholder="Введіть назву...">
+            <button type="button" id="search-btn" class="btn btn-outline-blue">Пошук</button>
+            <button type="button" id="clear-btn" class="btn btn-outline-red">Очистити</button>
+        </div>
+    </nav>
+
+    <div class="page-body">
+        <aside class="sidebar">
+            <h2>Керування стадіонами</h2>
+
+            <div class="sidebar__row">
+                <span>Сортувати за найбільшою кількістю глядачів</span>
+                <label class="toggle">
+                    <input type="checkbox" id="sort-toggle">
+                    <span class="toggle__slider"></span>
+                </label>
+            </div>
+
+            <div class="sidebar__row" style="flex-direction: column; align-items: flex-start; border-bottom: none;">
+                <span>Порахувати сумарну кількість глядачів:</span>
+                <button type="button" id="count-btn" class="btn btn-outline-blue" style="margin-top: 10px;">Порахувати</button>
+                <p class="sidebar__count-value">Всього глядачів: <strong id="total-expenses">-</strong></p>
+            </div>
+        </aside>
+
+        <section id="stadium-grid" class="stadium-grid">
+            <article class="stadium-card">
+                <div class="stadium-card__image">🏟️</div>
+                <h3 class="stadium-card__title">НСК «Олімпійський»  Київ</h3>
+                <p class="stadium-card__text">
+                    Кількість глядачів: 70 050<br>
+                    Потужність освітлення: 2 200 лк
+                </p>
+                <p class="stadium-card__meta">Востаннє оновлено 12 хв тому</p>
+                <div class="stadium-card__actions">
+                    <a href="#" class="btn btn-edit">Редагувати</a>
+                    <button type="button" class="btn btn-remove">Видалити</button>
+                </div>
+            </article>
+            <article class="stadium-card">
+                <div class="stadium-card__image">🏟️</div>
+                <h3 class="stadium-card__title">Арена Львів</h3>
+                <p class="stadium-card__text">
+                    Кількість глядачів: 34 915<br>
+                    Потужність освітлення: 1 800 лк
+                </p>
+                <p class="stadium-card__meta">Востаннє оновлено 45 хв тому</p>
+                <div class="stadium-card__actions">
+                    <a href="#" class="btn btn-edit">Редагувати</a>
+                    <button type="button" class="btn btn-remove">Видалити</button>
+                </div>
+            </article>
+            <article class="stadium-card">
+                <div class="stadium-card__image">🏟️</div>
+                <h3 class="stadium-card__title">Донбас Арена  Донецьк</h3>
+                <p class="stadium-card__text">
+                    Кількість глядачів: 52 187<br>
+                    Потужність освітлення: 2 000 лк
+                </p>
+                <p class="stadium-card__meta">Востаннє оновлено 5 хв тому</p>
+                <div class="stadium-card__actions">
+                    <a href="#" class="btn btn-edit">Редагувати</a>
+                    <button type="button" class="btn btn-remove">Видалити</button>
+                </div>
+            </article>
+            <article class="stadium-card">
+                <div class="stadium-card__image">🏟️</div>
+                <h3 class="stadium-card__title">Чорноморець  Одеса</h3>
+                <p class="stadium-card__text">
+                    Кількість глядачів: 34 164<br>
+                    Потужність освітлення: 1 600 лк
+                </p>
+                <p class="stadium-card__meta">Востаннє оновлено 2 год тому</p>
+                <div class="stadium-card__actions">
+                    <a href="#" class="btn btn-edit">Редагувати</a>
+                    <button type="button" class="btn btn-remove">Видалити</button>
+                </div>
+            </article>
+            <article class="stadium-card">
+                <div class="stadium-card__image">🏟️</div>
+                <h3 class="stadium-card__title">Металіст  Харків</h3>
+                <p class="stadium-card__text">
+                    Кількість глядачів: 40 003<br>
+                    Потужність освітлення: 1 750 лк
+                </p>
+                <p class="stadium-card__meta">Востаннє оновлено 3 хв тому</p>
+                <div class="stadium-card__actions">
+                    <a href="#" class="btn btn-edit">Редагувати</a>
+                    <button type="button" class="btn btn-remove">Видалити</button>
+                </div>
+            </article>
+        </section>
+    </div>
+
+</body>
+</html>
