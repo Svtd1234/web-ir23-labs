@@ -1,0 +1,39 @@
+.footer {
+    width: 100%;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 30px 5%;
+}
+
+.footer__container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.footer__contact {
+    opacity: 0.8;
+}
+
+.footer__logo-img {
+    height: 24px;
+    width: auto;
+    display: block;
+}
+
+.footer__links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer__link {
+    opacity: 0.8;
+    transition: opacity var(--transition-fast);
+}
+
+.footer__link:hover {
+    opacity: 1;
+}
