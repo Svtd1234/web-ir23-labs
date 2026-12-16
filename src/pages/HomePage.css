@@ -1,0 +1,17 @@
+.home {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .home {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home__content {
+  min-width: 0;
+}
+
