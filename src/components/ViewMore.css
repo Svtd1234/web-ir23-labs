@@ -1,0 +1,16 @@
+.view-more__status {
+  margin: 24px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.view-more__action {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.view-more__action .btn {
+  padding: 11px 28px;
+}

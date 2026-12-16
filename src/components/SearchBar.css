@@ -1,0 +1,26 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-bar__input {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-bar .btn {
+  padding: 8px 16px;
+}
+
+@media (min-width: 961px) {
+  .search-bar__input {
+    min-width: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar .btn {
+    padding: 8px 12px;
+  }
+}
