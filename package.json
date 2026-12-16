@@ -1,0 +1,9 @@
+{
+  "name": "stadium-crud",
+  "version": "1.0.0",
+  "description": "CRUD застосунок Стадіони: Node.js REST API (без залежностей) + vanilla JS фронтенд",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

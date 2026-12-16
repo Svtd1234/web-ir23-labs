@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <span class="navbar__brand">Стадіони</span>
+        <a href="index.html" class="navbar__tab active">Мої стадіони</a>
+        <a href="create.html" class="navbar__tab">Створити стадіон</a>
+
+        <div class="navbar__search">
+            <input type="text" id="search-input" placeholder="Введіть назву...">
+            <button type="button" id="search-btn" class="btn btn-outline-blue">Пошук</button>
+            <button type="button" id="clear-btn" class="btn btn-outline-red">Очистити</button>
+        </div>
+    </nav>
+
+    <div class="page-body">
+        <aside class="sidebar">
+            <h2>Керування стадіонами</h2>
+
+            <div class="sidebar__row">
+                <span>Сортувати за найбільшою кількістю глядачів</span>
+                <label class="toggle">
+                    <input type="checkbox" id="sort-toggle">
+                    <span class="toggle__slider"></span>
+                </label>
+            </div>
+
+            <div class="sidebar__row" style="flex-direction: column; align-items: flex-start; border-bottom: none;">
+                <span>Порахувати сумарну кількість глядачів:</span>
+                <button type="button" id="count-btn" class="btn btn-outline-blue" style="margin-top: 10px;">Порахувати</button>
+                <p class="sidebar__count-value">Всього глядачів: <strong id="total-expenses">-</strong></p>
+            </div>
+        </aside>
+
+        <section id="stadium-grid" class="stadium-grid">
+        </section>
+    </div>
+
+    <script src="js/stadium.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/view.js"></script>
+</body>
+</html>
