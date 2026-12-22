@@ -1,5 +1,6 @@
 import rootReducer from './reducers';
-import { addToCart, clearCart, decreaseQuantity, removeFromCart } from './actions';
+import { addToCart, changeEventType, clearCart, decreaseQuantity, removeFromCart } from './actions';
+import { selectCartSpectators } from './selectors';
 
 const arena = { id: 2, name: 'Арена Львів', spectators: 34915, lighting: 1800, updatedAt: 1 };
 const donbas = { id: 3, name: 'Донбас Арена, Донецьк', spectators: 52187, lighting: 2000 };
@@ -10,7 +11,14 @@ test('додає новий стадіон з кількістю 1 і збері
   const state = reduce(undefined, addToCart(arena));
 
   expect(state.cart.items).toEqual([
-    { id: 2, name: 'Арена Львів', spectators: 34915, lighting: 1800, quantity: 1 },
+    {
+      id: 2,
+      name: 'Арена Львів',
+      spectators: 34915,
+      lighting: 1800,
+      quantity: 1,
+      eventType: 'football',
+    },
   ]);
 });
 
@@ -43,4 +51,18 @@ test('редюсер не змінює попередній стан', () => {
   reduce(before, addToCart(arena), removeFromCart(2));
 
   expect(JSON.stringify(before)).toBe(snapshot);
+});
+
+test('зміна типу заходу оновлює лише потрібний рядок і перераховує глядачів', () => {
+  const state = reduce(
+    undefined,
+    addToCart(arena),
+    addToCart(arena),
+    addToCart(donbas),
+    changeEventType(2, 'concert')
+  );
+
+  expect(state.cart.items[0].eventType).toBe('concert');
+  expect(state.cart.items[1].eventType).toBe('football');
+  expect(selectCartSpectators(state)).toBe(Math.round(34915 * 0.85) * 2 + 52187);
 });
